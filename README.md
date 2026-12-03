@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Purva Nawalkar 👋
 
-<!--
-**Purva-11/Purva-11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full Stack Developer · Data Scientist · AI/ML Engineer (in progress) · Startup Builder**
+📍 Nagpur, Maharashtra · 💼 [LinkedIn](https://www.linkedin.com/in/purva-nawalkar-210456390/)
 
-Here are some ideas to get you started:
+I build products end to end: web apps, data pipelines and ML models. I'm currently deepening my AI/ML skills and building early-stage startups.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured projects
+- **[EduNova AI](https://github.com/Purva-11/EduNova-AI-TeamSynapse)**: personalized learning platform, built with Team Synapse for the Rising India Hackathon
+- **Global Bridge**: _one-line description_
+- **Maharoot**: _one-line description_
+
+## 🛠 Tech stack
+Python · JavaScript · HTML/CSS · Jupyter · Git/GitHub
+_(add React, Node, SQL, PyTorch, etc. only if you use them)_
+
+## 🎯 Currently
+Learning machine learning and deep learning · building startup MVPs · open to internships and entry-level roles
